@@ -1,0 +1,11 @@
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: example

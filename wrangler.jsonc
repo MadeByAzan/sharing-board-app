@@ -1,0 +1,24 @@
+// Sharing Board. Copyright (c) 2026 madebyazan, https://madebyazan.com/?from=github. MIT licence: keep this notice.
+{
+  "name": "sharing-board",
+  "main": "./src/index.js",
+  "compatibility_date": "2025-09-01",
+
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+
+  "d1_databases": [{ "binding": "DB" }],
+
+  "r2_buckets": [{ "binding": "FILES" }],
+
+  "durable_objects": {
+    "bindings": [{ "name": "LIMITER", "class_name": "RateLimiter" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RateLimiter"] }],
+  "observability": {
+    "enabled": false
+  }
+}

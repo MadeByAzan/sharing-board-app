@@ -1,0 +1,32 @@
+[
+  {
+    "day": "Mon",
+    "high": 9,
+    "low": 3,
+    "sky": "cloudy"
+  },
+  {
+    "day": "Tue",
+    "high": 11,
+    "low": 5,
+    "sky": "rain"
+  },
+  {
+    "day": "Wed",
+    "high": 13,
+    "low": 6,
+    "sky": "sunny"
+  },
+  {
+    "day": "Thu",
+    "high": 10,
+    "low": 4,
+    "sky": "windy"
+  },
+  {
+    "day": "Fri",
+    "high": 12,
+    "low": 7,
+    "sky": "sunny"
+  }
+]
